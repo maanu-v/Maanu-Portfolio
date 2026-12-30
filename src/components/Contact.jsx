@@ -46,7 +46,7 @@ const Contact = () => {
 
             <div className="social-links">
               <a href="https://github.com/maanu-v" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
-              <a href="https://linkedin.com/in/manasa-v" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
+              <a href="https://linkedin.com/in/manasa-v20" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
             </div>
           </motion.div>
         </div>

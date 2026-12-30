@@ -47,7 +47,7 @@ const Hero = () => {
                     transition={{ duration: 0.8, delay: 0.8 }}
                 >
                     <a href="https://github.com/maanu-v" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
-                    <a href="https://linkedin.com/in/manasa-v" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
+                    <a href="https://linkedin.com/in/manasa-v20" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
                     <a href="mailto:manuvenke06@gmail.com"><FaEnvelope /></a>
                 </motion.div>
             </div>
